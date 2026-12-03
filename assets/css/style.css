@@ -10904,8 +10904,8 @@ a.a11y-contact-item:hover i {
   height: auto;
   max-width: 72%;
   margin: 0 auto 18px;
-  /* Subtle drop-shadow so the white mark reads against any bg bleed */
-  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.22));
+  /* Light outline keeps the blue mountain distinct from the blue header */
+  filter: drop-shadow(0 0 0.5px rgba(255, 255, 255, 0.85));
   -webkit-user-select: none;
   user-select: none;
   -webkit-user-drag: none;
